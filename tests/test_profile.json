@@ -1,0 +1,259 @@
+{
+	"goals": [
+		{
+			"id": "test-wake",
+			"title": "Get up before 8",
+			"days": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7
+			],
+			"priority": "high",
+			"color": "butter"
+		},
+		{
+			"id": "test-water",
+			"title": "Drink 8 glasses of water",
+			"days": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7
+			],
+			"priority": "medium",
+			"color": "sky",
+			"metrics": [
+				"test-water"
+			]
+		},
+		{
+			"id": "test-walk",
+			"title": "Walk 30 minutes",
+			"days": [
+				1,
+				3,
+				5,
+				6
+			],
+			"priority": "medium",
+			"color": "pistachio"
+		},
+		{
+			"id": "test-gym",
+			"title": "Gym",
+			"days": [
+				2,
+				4
+			],
+			"priority": "high",
+			"color": "peach"
+		},
+		{
+			"id": "test-read",
+			"title": "Read 20 pages",
+			"days": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7
+			],
+			"priority": "low",
+			"color": "lilac"
+		},
+		{
+			"id": "test-clean",
+			"title": "Clean the flat",
+			"days": [
+				6
+			],
+			"priority": "medium",
+			"color": "mint"
+		},
+		{
+			"id": "test-laundry",
+			"title": "Laundry",
+			"days": [
+				7
+			],
+			"everyWeeks": 2,
+			"priority": "low",
+			"color": "periwinkle"
+		},
+		{
+			"id": "test-family",
+			"title": "Call family",
+			"days": [
+				7
+			],
+			"priority": "medium",
+			"color": "blush"
+		},
+		{
+			"id": "test-bills",
+			"title": "Pay the bills",
+			"days": [
+				1
+			],
+			"everyWeeks": 4,
+			"startDate": "2026-12-07",
+			"priority": "high",
+			"color": "peach",
+			"metrics": [
+				"test-bills",
+				"test-paylink"
+			]
+		},
+		{
+			"id": "test-advent",
+			"title": "Open the advent calendar",
+			"days": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7
+			],
+			"startDate": "2026-12-01",
+			"endDate": "2026-12-24",
+			"priority": "low",
+			"color": "blush"
+		},
+		{
+			"id": "test-spend",
+			"title": "Note today's spending",
+			"days": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7
+			],
+			"priority": "medium",
+			"color": "peach",
+			"metrics": [
+				"test-spending"
+			]
+		},
+		{
+			"id": "test-weigh",
+			"title": "Weigh yourself",
+			"days": [
+				1,
+				4
+			],
+			"priority": "medium",
+			"color": "lilac",
+			"metrics": [
+				"test-weight"
+			]
+		},
+		{
+			"id": "test-qr",
+			"title": "Do the online task",
+			"days": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7
+			],
+			"metrics": [
+				"test-paylink"
+			],
+			"color": "butter"
+		}
+	],
+	"metrics": [
+		{
+			"id": "test-spending",
+			"name": "Spending",
+			"unit": "€",
+			"kind": "money",
+			"aggregate": "sum",
+			"color": "peach",
+			"categories": [
+				"Food",
+				"Transport",
+				"Fun",
+				"Home",
+				"Other"
+			]
+		},
+		{
+			"id": "test-bills",
+			"name": "Bills",
+			"unit": "€",
+			"kind": "money",
+			"aggregate": "sum",
+			"color": "butter",
+			"categories": [
+				"Rent",
+				"Electricity",
+				"Water",
+				"Internet",
+				"Phone"
+			]
+		},
+		{
+			"id": "test-income",
+			"name": "Income",
+			"unit": "€",
+			"kind": "money",
+			"aggregate": "sum",
+			"color": "pistachio",
+			"categories": [
+				"Salary",
+				"Other"
+			]
+		},
+		{
+			"id": "test-water",
+			"name": "Water",
+			"unit": "glasses",
+			"kind": "count",
+			"aggregate": "sum",
+			"min": 0,
+			"max": 20,
+			"color": "sky"
+		},
+		{
+			"id": "test-weight",
+			"name": "Weight",
+			"unit": "kg",
+			"kind": "number",
+			"decimals": 1,
+			"aggregate": "last",
+			"min": 30,
+			"max": 250,
+			"color": "lilac"
+		},
+		{
+			"id": "test-paylink",
+			"name": "QR metric",
+			"kind": "link",
+			"color": "butter",
+			"urls": [
+				"https://example.com/pay",
+				"https://example.com/task/1",
+				"https://example.com/task/2",
+				"https://example.com/task/3"
+			]
+		}
+	]
+}

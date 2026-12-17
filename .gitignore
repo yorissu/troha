@@ -1,15 +1,14 @@
 
-# Secrets: the real settings (see .env.example)
-.env
-
-# Old data from before the rewrite, if it's still there
-data/
-
 # Built and downloaded
-client/node_modules/
-client/dist/
+/node_modules/
+/dist/
+/core/target/
+/core/gen/schemas/
 
-# Developing
-dev.db*
-__pycache__/
-.venv/
+# The end-to-end test's screenshots
+/e2e_screens/
+dev_data*
+
+# The real data file (copied to the Raspberry Pi) and the profile it was made from: personal, never in git.
+/data/
+/profiles/

@@ -1,0 +1,47 @@
+{
+	"$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+	"productName": "Troha",
+	"version": "3.0.0",
+	"identifier": "app.troha.board",
+	"build": {
+		"frontendDist": "../dist",
+		"devUrl": "http://localhost:5174",
+		"beforeDevCommand": "npm run dev",
+		"beforeBuildCommand": "npm run build"
+	},
+	"app": {
+		"withGlobalTauri": false,
+		"windows": [
+			{
+				"label": "main",
+				"title": "Troha",
+				"width": 1280,
+				"height": 720,
+				"minWidth": 480,
+				"minHeight": 480,
+				"resizable": true
+			}
+		],
+		"security": {
+			"csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' ipc: http://ipc.localhost"
+		}
+	},
+	"bundle": {
+		"active": true,
+		"targets": [
+			"deb",
+			"appimage",
+			"msi",
+			"nsis"
+		],
+		"category": "Productivity",
+		"shortDescription": "A habit and metrics board",
+		"icon": [
+			"icons/32x32.png",
+			"icons/128x128.png",
+			"icons/128x128@2x.png",
+			"icons/icon.png",
+			"icons/icon.ico"
+		]
+	}
+}

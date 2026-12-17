@@ -1,0 +1,40 @@
+{
+	"goals": [
+		{
+			"id": "sensate-focus",
+			"name": "Sensate focus with Tomas",
+			"private": true,
+			"cover": "Quiet evening",
+			"color": "blush",
+			"priority": "medium",
+			"about": "Sex therapy homework from Dr. Kairienė, stage 1: no sex, just touch.\n30 minutes, bedroom warm, phones off, door locked.\nTake turns: 15 minutes each, then swap. Notice how it feels, not where it's going.\nIf I tense up or feel pressure: say \"pause\" and just lie together.\nAfterwards, write down one thing that felt good and one that didn't, for Thursday.",
+			"links": [
+				"https://en.wikipedia.org/wiki/Sensate_focus",
+				"https://www.nhs.uk/conditions/psychosexual-therapy/"
+			],
+			"input": "text",
+			"startDate": "2026-12-07",
+			"times": {
+				"count": 2,
+				"period": "week",
+				"repeat": true
+			}
+		},
+		{
+			"id": "sti-test",
+			"name": "STI test before we stop using condoms",
+			"private": true,
+			"cover": "Errand",
+			"color": "periwinkle",
+			"priority": "high",
+			"about": "Both of us, before we stop using condoms: full panel (HIV, syphilis, chlamydia, gonorrhoea, hepatitis B and C).\nNo peeing for 2 hours before. Bring my ID and insurance card.\nResults in about a week: talk about them together, whatever they are.",
+			"links": [
+				"https://www.nhs.uk/conditions/sexually-transmitted-infections-stis/",
+				"https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)"
+			],
+			"startDate": "2026-12-11",
+			"pattern": "1",
+			"endDate": "2026-12-11"
+		}
+	]
+}

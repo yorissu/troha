@@ -1,0 +1,7 @@
+{
+	"$schema": "../gen/schemas/desktop-schema.json",
+	"identifier": "default",
+	"description": "What Troha's own window may do: listen for the hub's requests (its own commands are always allowed). Nothing else of the core's: no window, path, menu or other APIs.",
+	"windows": ["main"],
+	"permissions": ["core:event:allow-listen", "core:event:allow-unlisten"]
+}

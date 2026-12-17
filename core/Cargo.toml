@@ -1,0 +1,58 @@
+[package]
+name = "troha"
+version = "3.0.0"
+description = "Troha: a habit and metrics board"
+edition = "2021"
+publish = false
+
+[lib]
+name = "troha_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.8.0", features = [] }
+
+[dependencies]
+# Keys wiped from memory once used (the "zeroize" features); nothing more than what's used.
+aes-gcm = { version = "0.11.1", default-features = false, features = ["aes", "alloc", "zeroize"] }
+argon2 = { version = "0.6.0", default-features = false, features = ["alloc", "zeroize"] }
+data-encoding = "2.11.1"
+dirs = "7.0.0"
+getrandom = "0.4.3"
+hkdf = "0.13.0"
+# The Secret Service on Linux (what it carries encrypted), the Credential Manager on Windows.
+keyring = { version = "3", features = ["sync-secret-service", "crypto-rust", "windows-native"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+sha2 = "0.11.3"
+sysinfo = { version = "0.40.5", default-features = false, features = ["component", "disk", "system"] }
+tauri = { version = "2.13.0", features = [] }
+tauri-plugin-single-instance = "2.5.5"
+thiserror = "2.0.21"
+tiny_http = "0.12"
+zeroize = "1.9.2"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true
+
+# Small everywhere, but fast where it counts: the PIN check (Argon2id, a second or so
+# on a Pi) and the encryption of the data file.
+[profile.release.package.argon2]
+opt-level = 3
+[profile.release.package.blake2]
+opt-level = 3
+[profile.release.package.aes]
+opt-level = 3
+[profile.release.package.aes-gcm]
+opt-level = 3
+[profile.release.package.ghash]
+opt-level = 3
+[profile.release.package.polyval]
+opt-level = 3
+
+[dev-dependencies]
+tempfile = "3.27.0"

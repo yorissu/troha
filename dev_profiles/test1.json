@@ -1,0 +1,212 @@
+{
+	"goals": [
+		{
+			"id": "breakfast",
+			"name": "Weigh yourself",
+			"color": "butter",
+			"priority": "high",
+			"startDate": "2026-12-07",
+			"pattern": "1",
+			"about": "Before breakfast, after the toilet.\nSame scale, same spot, no clothes.",
+			"input": "number",
+			"unit": "kg",
+			"decimals": 1
+		},
+		{
+			"id": "breakfast-make-breakfast",
+			"name": "Make breakfast",
+			"color": "butter",
+			"priority": "high",
+			"startDate": "2026-12-07",
+			"pattern": "1",
+			"meal": "breakfast"
+		},
+		{
+			"id": "breakfast-clean-kitchen",
+			"name": "Clean up after breakfast",
+			"color": "butter",
+			"priority": "high",
+			"startDate": "2026-12-07",
+			"pattern": "1",
+			"about": "Dishes in the dishwasher, wipe the counter and the hob.\nTake the bin out if it's full."
+		},
+		{
+			"id": "lunch",
+			"name": "Make lunch",
+			"color": "peach",
+			"priority": "high",
+			"startDate": "2026-12-07",
+			"pattern": "1",
+			"meal": "lunch"
+		},
+		{
+			"id": "lunch-clean-kitchen",
+			"name": "Clean up after lunch",
+			"color": "peach",
+			"priority": "high",
+			"startDate": "2026-12-07",
+			"pattern": "1",
+			"about": "Dishes in the dishwasher, wipe the counter and the hob.\nTake the bin out if it's full."
+		},
+		{
+			"id": "dinner",
+			"name": "Make dinner",
+			"color": "blush",
+			"priority": "high",
+			"startDate": "2026-12-07",
+			"pattern": "1",
+			"meal": "dinner"
+		},
+		{
+			"id": "dinner-clean-kitchen",
+			"name": "Clean up after dinner",
+			"color": "blush",
+			"priority": "high",
+			"startDate": "2026-12-07",
+			"pattern": "1",
+			"about": "Dishes in the dishwasher, wipe the counter and the hob.\nTake the bin out if it's full."
+		},
+		{
+			"id": "dessert",
+			"name": "Something sweet",
+			"color": "lilac",
+			"priority": "low",
+			"startDate": "2026-12-07",
+			"times": {
+				"count": 3,
+				"period": "week",
+				"repeat": true
+			},
+			"meal": "dessert"
+		},
+		{
+			"id": "exercise",
+			"name": "Jog",
+			"color": "mint",
+			"priority": "high",
+			"startDate": "2026-12-07",
+			"times": {
+				"count": 3,
+				"period": "week",
+				"repeat": true
+			},
+			"about": "Easy pace: you can still talk.\nAbout 25 minutes. Walk the first 5 to warm up.",
+			"input": "number",
+			"unit": "km",
+			"decimals": 1
+		},
+		{
+			"id": "exercise-stretch",
+			"name": "Stretch",
+			"color": "mint",
+			"priority": "high",
+			"startDate": "2026-12-07",
+			"times": {
+				"count": 3,
+				"period": "week",
+				"repeat": true
+			},
+			"about": "Calves, hamstrings, quads, hips: 30 seconds each side.\nNo bouncing."
+		},
+		{
+			"id": "reading",
+			"name": "Reading",
+			"color": "sky",
+			"priority": "medium",
+			"startDate": "2026-12-07",
+			"times": {
+				"count": 4,
+				"period": "week",
+				"repeat": true
+			},
+			"input": "number",
+			"unit": "pages",
+			"decimals": 0
+		},
+		{
+			"id": "housework",
+			"name": "Vacuum the floors",
+			"color": "pistachio",
+			"priority": "medium",
+			"startDate": "2026-12-07",
+			"times": {
+				"count": 2,
+				"period": "week",
+				"repeat": true
+			},
+			"about": "Living room, hall, bedroom. Under the bed once a month."
+		},
+		{
+			"id": "housework-water-plants",
+			"name": "Water the plants",
+			"color": "pistachio",
+			"priority": "medium",
+			"startDate": "2026-12-07",
+			"times": {
+				"count": 2,
+				"period": "week",
+				"repeat": true
+			},
+			"about": "Monstera: only if the top 3 cm are dry. Herbs on the sill: always."
+		},
+		{
+			"id": "sheets",
+			"name": "Change the sheets",
+			"color": "periwinkle",
+			"priority": "medium",
+			"startDate": "2026-12-06",
+			"pattern": "1000000",
+			"about": "Fresh set from the top shelf. Old ones straight into the wash at 60 °C."
+		},
+		{
+			"id": "utilities",
+			"name": "Pay for heating",
+			"color": "sky",
+			"priority": "high",
+			"startDate": "2026-12-01",
+			"pattern": "1",
+			"monthDay": 20,
+			"about": "The bill comes by e-mail around the 15th.",
+			"links": [
+				"https://example.com/pay/heating"
+			],
+			"input": "number",
+			"unit": "€",
+			"decimals": 2
+		},
+		{
+			"id": "utilities-pay-power",
+			"name": "Pay for electricity",
+			"color": "sky",
+			"priority": "high",
+			"startDate": "2026-12-01",
+			"pattern": "1",
+			"monthDay": 20,
+			"links": [
+				"https://example.com/pay/electricity"
+			],
+			"input": "number",
+			"unit": "€",
+			"decimals": 2
+		},
+		{
+			"id": "evening",
+			"name": "Brush and floss (braces)",
+			"color": "periwinkle",
+			"priority": "low",
+			"startDate": "2026-12-07",
+			"pattern": "1",
+			"about": "Brush 2 minutes, then the interdental brush round every bracket.\nFloss with the threader. Rinse with fluoride."
+		},
+		{
+			"id": "evening-journal",
+			"name": "Write a few lines",
+			"color": "periwinkle",
+			"priority": "low",
+			"startDate": "2026-12-07",
+			"pattern": "1",
+			"about": "What went well today, and one thing for tomorrow.",
+			"input": "text"
+		}
+	]
+}

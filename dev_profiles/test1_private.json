@@ -1,0 +1,26 @@
+{
+	"goals": [
+		{ "id": "the-pill", "name": "Take the pill", "private": true, "cover": "Vitamins", "color": "blush", "priority": "high",
+			"about": "With breakfast, same time every day.\nMissed by more than 12 hours: read the leaflet, and condoms for the next 7 days.\nNew pack on the 1st: pick it up at the pharmacy a few days before.",
+			"startDate": "2026-12-01", "pattern": "1" },
+		{ "id": "therapy", "name": "Therapy with Rasa", "private": true, "cover": "Appointment", "color": "lilac", "priority": "high",
+			"about": "Thursdays 17:30. Gedimino pr. 9, 3rd floor, ring \"Psichoterapija\".\n55 €, cash or transfer.\nOn the way: what do I actually want to talk about this week? Look at the notes.",
+			"startDate": "2026-12-03", "pattern": "1000000" },
+		{ "id": "thought-record", "name": "Thought record (therapy homework)", "private": true, "cover": "Notes", "color": "periwinkle", "priority": "medium",
+			"about": "One moment that set me off this week:\n1. What happened (just the facts)\n2. What went through my head\n3. How strong the feeling was, 0–100\n4. What would I tell a friend who thought that?\nDon't need to fix it. Just write it down.",
+			"input": "text", "startDate": "2026-12-07", "times": { "count": 3, "period": "week", "repeat": true } },
+		{ "id": "no-drinking", "name": "No drinking today", "private": true, "cover": "Streak", "color": "mint", "priority": "high",
+			"about": "Cravings: write down how bad, 0–10.\nIf it gets hard: text Aistė, go out for a walk, have a sparkling water with lime.\nNothing in the flat. Friday drinks: say I'm driving.",
+			"input": "number", "unit": "/10", "decimals": 0, "startDate": "2026-11-16", "pattern": "1" },
+		{ "id": "pelvic-floor", "name": "Pelvic floor exercises", "private": true, "color": "peach", "priority": "low",
+			"about": "3 sets of 10: squeeze for 5 seconds, let go for 5.\nKeep breathing, don't squeeze my bum or thighs.\nLying down for now; sitting once it gets easy.",
+			"startDate": "2026-12-01", "pattern": "1" },
+		{ "id": "date-night", "name": "Date night with Tomas", "private": true, "cover": "Evening plans", "color": "butter", "priority": "medium",
+			"about": "Phones in the drawer.\nTake turns choosing: cook something new, a film, or a walk along the Neris.\nNo talking about money, work or his mother.",
+			"startDate": "2026-12-07", "times": { "count": 1, "period": "week", "repeat": true } },
+		{ "id": "credit-card", "name": "Pay off the credit card", "private": true, "cover": "Admin", "color": "sky", "priority": "high",
+			"about": "At least 150 €, more if I can.\nOwed 2 340 € in November.\nThe card stays at home: not for groceries.",
+			"links": ["https://www.swedbank.lt/private"],
+			"input": "number", "unit": "€", "decimals": 2, "startDate": "2026-11-25", "pattern": "1", "monthDay": 25 }
+	]
+}

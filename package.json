@@ -1,0 +1,29 @@
+{
+	"name": "troha",
+	"private": true,
+	"version": "3.0.0",
+	"description": "Troha: a home hub (Tauri 2 + Svelte 5): the board, plus forms on the phone, opened from its QR codes.",
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"dev:test": "TROHA_DATA_DIR=\"$PWD/dev_data\" tauri dev",
+		"tauri": "tauri",
+		"build": "npm run check && vite build",
+		"check": "npm run check:styles && npm run check:layers",
+		"check:styles": "node scripts/check_styles.mjs",
+		"check:layers": "node scripts/check_layers.mjs",
+		"test": "npm run check && npm run test:ui && cargo test --manifest-path core/Cargo.toml",
+		"test:ui": "node --import ./tests/support/register.mjs --test 'tests/ui/*.test.js'",
+		"test:e2e": "node scripts/e2e.mjs"
+	},
+	"devDependencies": {
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
+		"@tauri-apps/cli": "^2.13.0",
+		"svelte": "^5.60.2",
+		"vite": "^8.4.1"
+	},
+	"dependencies": {
+		"@tauri-apps/api": "^2.13.0",
+		"qrcode-generator": "^2.0.4"
+	}
+}

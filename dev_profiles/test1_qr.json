@@ -1,0 +1,99 @@
+{
+	"goals": [
+		{
+			"id": "yoga",
+			"name": "Yoga",
+			"color": "lilac",
+			"priority": "medium",
+			"startDate": "2026-12-07",
+			"times": {
+				"count": 2,
+				"period": "week",
+				"repeat": true
+			},
+			"about": "Mat by the window. Pick one of the three: scan it, play it on the phone.",
+			"links": [
+				"https://www.youtube.com/results?search_query=yoga+for+beginners+20+minutes",
+				"https://www.youtube.com/results?search_query=yoga+for+back+pain+15+minutes",
+				"https://www.youtube.com/results?search_query=evening+yoga+stretch+10+minutes"
+			],
+			"input": "number",
+			"unit": "min",
+			"decimals": 0
+		},
+		{
+			"id": "language",
+			"name": "Language",
+			"color": "butter",
+			"priority": "medium",
+			"startDate": "2026-12-07",
+			"times": {
+				"count": 5,
+				"period": "week",
+				"repeat": true
+			},
+			"about": "One lesson at least. Headphones on.",
+			"links": [
+				"https://www.duolingo.com/learn"
+			],
+			"input": "number",
+			"unit": "XP",
+			"decimals": 0
+		},
+		{
+			"id": "mind",
+			"name": "Quiet ten minutes",
+			"color": "mint",
+			"priority": "low",
+			"startDate": "2026-12-07",
+			"pattern": "1",
+			"about": "Sit, phone on silent, eyes closed. Follow the voice.",
+			"links": [
+				"https://www.youtube.com/results?search_query=10+minute+guided+meditation"
+			],
+			"input": "number",
+			"unit": "min",
+			"decimals": 0
+		},
+		{
+			"id": "plan-week",
+			"name": "Look over the week's calendar",
+			"color": "sky",
+			"priority": "high",
+			"startDate": "2026-12-06",
+			"pattern": "1000000",
+			"about": "Anything that clashes with the goals? Move it now.",
+			"links": [
+				"https://calendar.google.com/calendar/r/week"
+			]
+		},
+		{
+			"id": "plan-week-order-groceries",
+			"name": "Order the groceries",
+			"color": "sky",
+			"priority": "high",
+			"startDate": "2026-12-06",
+			"pattern": "1000000",
+			"about": "Use the phone's shopping list (sidebar's phone button, then Shopping list, 7 days).",
+			"links": [
+				"https://www.barbora.lt",
+				"https://www.rimi.lt/e-parduotuve"
+			],
+			"input": "number",
+			"unit": "€",
+			"decimals": 2
+		},
+		{
+			"id": "leave-house",
+			"name": "Get ready to go out",
+			"color": "peach",
+			"priority": "medium",
+			"startDate": "2026-12-07",
+			"pattern": "1111100",
+			"about": "Rain after 15:00? Take the umbrella.",
+			"links": [
+				"https://www.meteo.lt/"
+			]
+		}
+	]
+}
